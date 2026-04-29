@@ -5,19 +5,97 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>California Refresh Cleaning Service — Friendly, Reliable Home Cleaning in San Luis Obispo County</title>
   <meta name="description" content="Bilingual, female-owned home cleaning in San Luis Obispo County. Recurring weekly, bi-weekly, and monthly cleans. Owned by Yesenia G. — friendly, thorough, customer-first." />
+  <meta name="keywords" content="house cleaning San Luis Obispo, home cleaning SLO County, bilingual cleaning service, recurring house cleaning, Paso Robles cleaning, Atascadero cleaning, Pismo Beach cleaning, Arroyo Grande cleaning, female-owned cleaning service, Spanish-speaking cleaners" />
+  <meta name="author" content="California Refresh Cleaning Service" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#1B5BAA" />
+  <meta name="geo.region" content="US-CA" />
+  <meta name="geo.placename" content="San Luis Obispo County" />
+
+  <link rel="canonical" href="https://www.californiarefresh.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.californiarefresh.com/" />
+  <link rel="alternate" hreflang="es" href="https://www.californiarefresh.com/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.californiarefresh.com/" />
 
   <!-- Open Graph / social preview -->
-  <meta property="og:title" content="California Refresh Cleaning Service" />
-  <meta property="og:description" content="Bilingual, female-owned home cleaning across San Luis Obispo County." />
+  <meta property="og:title" content="California Refresh Cleaning Service — San Luis Obispo County" />
+  <meta property="og:description" content="Bilingual, female-owned home cleaning in San Luis Obispo County. Reliable weekly, bi-weekly, and monthly cleans." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/logo-full.png" />
+  <meta property="og:url" content="https://www.californiarefresh.com/" />
+  <meta property="og:site_name" content="California Refresh Cleaning Service" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_US" />
+  <meta property="og:image" content="https://www.californiarefresh.com/assets/logo-full.png" />
+  <meta property="og:image:alt" content="California Refresh Cleaning Service logo" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="California Refresh Cleaning Service — San Luis Obispo County" />
+  <meta name="twitter:description" content="Bilingual, female-owned home cleaning in San Luis Obispo County." />
+  <meta name="twitter:image" content="https://www.californiarefresh.com/assets/logo-full.png" />
+  <meta name="twitter:image:alt" content="California Refresh Cleaning Service logo" />
+
+  <!-- LocalBusiness structured data for Google rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://www.californiarefresh.com/#business",
+    "name": "California Refresh Cleaning Service",
+    "alternateName": "California Refresh",
+    "description": "Bilingual, female-owned home cleaning service in San Luis Obispo County, California. Recurring weekly, bi-weekly, and monthly cleans.",
+    "url": "https://www.californiarefresh.com/",
+    "image": "https://www.californiarefresh.com/assets/logo-full.png",
+    "logo": "https://www.californiarefresh.com/assets/logo-full.png",
+    "email": "ca.refreshcleaning1@gmail.com",
+    "priceRange": "$$",
+    "knowsLanguage": ["en", "es"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Luis Obispo",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "San Luis Obispo County" },
+      { "@type": "City", "name": "San Luis Obispo" },
+      { "@type": "City", "name": "Paso Robles" },
+      { "@type": "City", "name": "Atascadero" },
+      { "@type": "City", "name": "Templeton" },
+      { "@type": "City", "name": "Pismo Beach" },
+      { "@type": "City", "name": "Arroyo Grande" },
+      { "@type": "City", "name": "Grover Beach" },
+      { "@type": "City", "name": "Nipomo" },
+      { "@type": "City", "name": "Morro Bay" },
+      { "@type": "City", "name": "Los Osos" },
+      { "@type": "City", "name": "Cambria" },
+      { "@type": "City", "name": "Cayucos" },
+      { "@type": "City", "name": "Avila Beach" },
+      { "@type": "City", "name": "Santa Margarita" }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Yesenia G."
+    },
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Recurring Home Cleaning",
+          "serviceType": "House cleaning",
+          "description": "Standard recurring home cleaning on a weekly, bi-weekly, or monthly schedule."
+        }
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
 
   <style>
     :root {
@@ -161,7 +239,7 @@
       overflow: hidden;
       background: var(--card);
     }
-    .lang-toggle button {
+    .lang-toggle a, .lang-toggle button {
       background: transparent;
       border: none;
       cursor: pointer;
@@ -171,23 +249,24 @@
       color: var(--muted);
       padding: 6px 12px;
       letter-spacing: 0.04em;
+      text-decoration: none;
       transition: background 0.15s, color 0.15s;
     }
-    .lang-toggle button.active {
+    .lang-toggle a.active, .lang-toggle button.active {
       background: var(--primary);
       color: #FFFFFF;
     }
-    .lang-toggle button:not(.active):hover {
+    .lang-toggle a:not(.active):hover, .lang-toggle button:not(.active):hover {
       background: var(--bg-soft);
       color: var(--ink);
     }
 
     @media (max-width: 720px) {
-      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links a:not(.nav-cta):not([hreflang]) { display: none; }
     }
     @media (max-width: 540px) {
       .nav-links { gap: 14px; }
-      .lang-toggle button { padding: 5px 9px; font-size: 0.72rem; }
+      .lang-toggle a, .lang-toggle button { padding: 5px 9px; font-size: 0.72rem; }
     }
 
     /* ---------- HERO ---------- */
@@ -652,21 +731,21 @@
   <!-- ========== NAV ========== -->
   <nav class="nav">
     <div class="nav-inner">
-      <a href="#" class="brand" aria-label="California Refresh Cleaning Service home">
-        <img src="assets/favicon.png" alt="" class="brand-icon" />
+      <a href="/" class="brand" aria-label="California Refresh Cleaning Service home">
+        <img src="/assets/favicon.png" alt="" class="brand-icon" />
         <span class="brand-name">
           <span class="top">California</span>
           <span class="bottom">Refresh</span>
         </span>
       </a>
       <div class="nav-links">
-        <a href="#about" data-i18n="nav.about">About</a>
-        <a href="#services" data-i18n="nav.services">Services</a>
-        <a href="#area" data-i18n="nav.area">Service Area</a>
-        <a href="#contact" class="nav-cta" data-i18n="nav.cta">Get a Quote</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#area">Service Area</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
         <div class="lang-toggle" role="group" aria-label="Language / Idioma">
-          <button type="button" data-lang="en" class="active" aria-label="English">EN</button>
-          <button type="button" data-lang="es" aria-label="Español">ES</button>
+          <a href="/" class="active" hreflang="en" aria-current="page" aria-label="English">EN</a>
+          <a href="/es/" hreflang="es" rel="alternate" aria-label="Ver en español">ES</a>
         </div>
       </div>
     </div>
@@ -675,7 +754,7 @@
   <!-- ========== HERO ========== -->
   <header class="hero">
     <div class="container hero-inner">
-      <img src="assets/logo-full.png" alt="California Refresh Cleaning Service" class="hero-logo" />
+      <img src="/assets/logo-full.png" alt="California Refresh Cleaning Service" class="hero-logo" />
       <span class="eyebrow" data-i18n="hero.eyebrow"><span class="eyebrow-dot"></span>Serving San Luis Obispo County</span>
       <h1 data-i18n="hero.h1">A spotless home, <span class="accent">made simple.</span></h1>
       <p class="lede" data-i18n="hero.lede">
@@ -938,7 +1017,7 @@
       <div class="footer-grid">
         <div>
           <div class="footer-logo">
-            <img src="assets/logo-white.png" alt="California Refresh Cleaning Service" />
+            <img src="/assets/logo-white.png" alt="California Refresh Cleaning Service" />
           </div>
           <p style="margin-top: 12px; max-width: 360px;" data-i18n="footer.tagline">
             Friendly, reliable home cleaning across San Luis Obispo County. Owned and run by Yesenia G.
@@ -966,231 +1045,18 @@
   </footer>
 
   <script>
-    // ========== i18n: English / Spanish ==========
-    const translations = {
-      en: {
-        'meta.title': 'California Refresh Cleaning Service — Friendly, Reliable Home Cleaning in San Luis Obispo County',
-        'meta.description': 'Bilingual, female-owned home cleaning in San Luis Obispo County. Recurring weekly, bi-weekly, and monthly cleans. Owned by Yesenia G. — friendly, thorough, customer-first.',
-        'nav.about': 'About',
-        'nav.services': 'Services',
-        'nav.area': 'Service Area',
-        'nav.cta': 'Get a Quote',
-        'hero.eyebrow': '<span class="eyebrow-dot"></span>Serving San Luis Obispo County',
-        'hero.h1': 'A spotless home, <span class="accent">made simple.</span>',
-        'hero.lede': 'Bilingual, female-owned cleaning across SLO County. Honest work, friendly faces, and a home that feels truly fresh — every visit.',
-        'hero.cta.primary': 'Get a Free Quote <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>',
-        'hero.cta.secondary': 'See Services',
-        'hero.meta.female': 'Female-owned',
-        'hero.meta.spanish': 'Se habla español',
-        'hero.meta.free': 'Free quotes',
-        'about.placeholder': 'Add a friendly photo of Yesenia here',
-        'about.eyebrow': '<span class="eyebrow-dot"></span>Meet the owner',
-        'about.h2': 'Hi, I’m <span class="accent">Yesenia.</span>',
-        'about.p1': 'I started California Refresh because I love what a truly clean home feels like — calm, welcoming, and ready for whatever the day brings. I bring care and attention to every job, and our team treats your home the way I’d want mine to be treated.',
-        'about.p2': 'Today I lead a dedicated team of cleaners, all trained to the standard I set when I started — careful, consistent, and respectful of your home. We aim to give you a dedicated cleaner who learns your space, so you see the same friendly face on every recurring visit.',
-        'badge.female': 'Female-owned',
-        'badge.bilingual': 'Bilingual',
-        'badge.local': 'Local to SLO County',
-        'badge.customer': 'Customer-first',
-        'services.eyebrow': '<span class="eyebrow-dot"></span>What I do',
-        'services.h2': 'Recurring home cleans, done right.',
-        'services.lede': 'One service, done thoroughly — keep your home consistently fresh on a schedule that works for you.',
-        'service.tag': 'Most Popular',
-        'service.title': 'Standard Recurring Clean',
-        'service.desc': 'Weekly, bi-weekly, or monthly visits with a dedicated cleaner from our team — same trusted person each time, with everything your home needs to stay tidy and feel cared for.',
-        'service.list.kitchen': 'Kitchens &amp; appliances (exterior)',
-        'service.list.bathroom': 'Full bathrooms',
-        'service.list.dust': 'Dusting &amp; surfaces',
-        'service.list.vacuum': 'Vacuuming &amp; mopping',
-        'service.list.bedroom': 'Bedrooms &amp; living areas',
-        'service.list.trash': 'Trash &amp; tidy-up',
-        'service.cta': 'Request a Free Quote',
-        'why.eyebrow': '<span class="eyebrow-dot"></span>Why California Refresh',
-        'why.h2': 'Cleaning you can count on.',
-        'why.1.title': 'Reliable &amp; on time',
-        'why.1.desc': 'Your dedicated cleaner, on a schedule that suits you. No surprises.',
-        'why.2.title': 'Bilingual service',
-        'why.2.desc': 'We serve clients in both English and Spanish, and we’ll always pair you with someone you can communicate with comfortably.',
-        'why.3.title': 'Female-owned',
-        'why.3.desc': 'A small, independent business — you’re supporting your neighbor, not a chain.',
-        'why.4.title': 'Personal touch',
-        'why.4.desc': 'We take time to learn your home. The little things matter — and we notice them.',
-        'area.eyebrow': '<span class="eyebrow-dot"></span>Service Area',
-        'area.h2': 'Proudly cleaning across San Luis Obispo County.',
-        'area.note': 'Don’t see your town? Just ask — happy to travel for the right fit.',
-        'contact.eyebrow': '<span class="eyebrow-dot"></span>Get in touch',
-        'contact.h2': 'Request your free quote.',
-        'contact.lede': 'Tell us a bit about your home and what you’re looking for. We’ll get back to you within one business day.',
-        'form.success': '¡Gracias! Thanks for reaching out — we’ll be in touch within one business day.',
-        'form.name': 'Name',
-        'form.phone': 'Phone',
-        'form.email': 'Email',
-        'form.city': 'City',
-        'form.city.placeholder': 'e.g. San Luis Obispo',
-        'form.frequency': 'Cleaning frequency',
-        'form.freq.notsure': 'Not sure yet',
-        'form.freq.weekly': 'Weekly',
-        'form.freq.biweekly': 'Bi-weekly',
-        'form.freq.monthly': 'Monthly',
-        'form.freq.onetime': 'One-time',
-        'form.message': 'Tell us about your home',
-        'form.message.placeholder': 'Bedrooms, bathrooms, square footage if you know it, and anything special we should know.',
-        'form.note': 'We’ll reply within one business day.',
-        'form.send': 'Send Request <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>',
-        'footer.tagline': 'Friendly, reliable home cleaning across San Luis Obispo County. Owned and run by Yesenia G.',
-        'footer.explore': 'Explore',
-        'footer.contact': 'Contact',
-        'footer.quote': 'Request a quote',
-        'footer.copyright.prefix': '©',
-        'footer.copyright': 'California Refresh Cleaning Service. All rights reserved.',
-        'footer.made': 'Made with care in San Luis Obispo County.',
-        'form.error.fail': 'Something went wrong sending your message. Please try again or email ca.refreshcleaning1@gmail.com.',
-        'form.error.network': 'Network error. Please try again or email ca.refreshcleaning1@gmail.com.'
-      },
-      es: {
-        'meta.title': 'California Refresh Cleaning Service — Limpieza del hogar amable y confiable en el Condado de San Luis Obispo',
-        'meta.description': 'Limpieza del hogar bilingüe, de propiedad femenina, en el Condado de San Luis Obispo. Visitas recurrentes semanales, quincenales y mensuales. De Yesenia G. — amable, detallista y enfocada en el cliente.',
-        'nav.about': 'Sobre mí',
-        'nav.services': 'Servicios',
-        'nav.area': 'Zona de servicio',
-        'nav.cta': 'Pide cotización',
-        'hero.eyebrow': '<span class="eyebrow-dot"></span>Servimos al Condado de San Luis Obispo',
-        'hero.h1': 'Un hogar impecable, <span class="accent">sin complicaciones.</span>',
-        'hero.lede': 'Limpieza bilingüe y de propiedad femenina en todo el Condado de SLO. Trabajo honesto, trato amable y un hogar que se siente verdaderamente fresco — en cada visita.',
-        'hero.cta.primary': 'Pide tu cotización gratis <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>',
-        'hero.cta.secondary': 'Ver servicios',
-        'hero.meta.female': 'Propiedad femenina',
-        'hero.meta.spanish': 'Se habla español',
-        'hero.meta.free': 'Cotización gratis',
-        'about.placeholder': 'Aquí va una foto amable de Yesenia',
-        'about.eyebrow': '<span class="eyebrow-dot"></span>Conoce a la dueña',
-        'about.h2': 'Hola, soy <span class="accent">Yesenia.</span>',
-        'about.p1': 'Comencé California Refresh porque me encanta cómo se siente un hogar verdaderamente limpio — tranquilo, acogedor y listo para lo que el día traiga. Pongo cuidado y atención en cada trabajo, y nuestro equipo trata tu casa como me gustaría que trataran la mía.',
-        'about.p2': 'Hoy lidero un equipo dedicado de personas de limpieza, todas entrenadas con el estándar que establecí desde el principio — cuidadosas, consistentes y respetuosas con tu hogar. Buscamos asignarte una persona dedicada que aprenda tu casa, para que veas la misma cara amable en cada visita recurrente.',
-        'badge.female': 'Propiedad femenina',
-        'badge.bilingual': 'Bilingüe',
-        'badge.local': 'Local del Condado de SLO',
-        'badge.customer': 'Cliente primero',
-        'services.eyebrow': '<span class="eyebrow-dot"></span>Lo que hago',
-        'services.h2': 'Limpieza recurrente del hogar, bien hecha.',
-        'services.lede': 'Un solo servicio, hecho a fondo — mantén tu hogar consistentemente fresco con un horario que te funcione.',
-        'service.tag': 'Más popular',
-        'service.title': 'Limpieza recurrente estándar',
-        'service.desc': 'Visitas semanales, quincenales o mensuales con una persona dedicada de nuestro equipo — la misma persona de confianza cada vez, con todo lo que tu hogar necesita para mantenerse en orden y bien cuidado.',
-        'service.list.kitchen': 'Cocinas y electrodomésticos (exterior)',
-        'service.list.bathroom': 'Baños completos',
-        'service.list.dust': 'Polvo y superficies',
-        'service.list.vacuum': 'Aspirado y trapeado',
-        'service.list.bedroom': 'Habitaciones y áreas comunes',
-        'service.list.trash': 'Basura y orden',
-        'service.cta': 'Pide tu cotización gratis',
-        'why.eyebrow': '<span class="eyebrow-dot"></span>Por qué California Refresh',
-        'why.h2': 'Limpieza con la que puedes contar.',
-        'why.1.title': 'Confiable y puntual',
-        'why.1.desc': 'Tu persona dedicada de limpieza, en un horario que te funcione. Sin sorpresas.',
-        'why.2.title': 'Servicio bilingüe',
-        'why.2.desc': 'Atendemos a clientes en inglés y español, y siempre te asignamos a alguien con quien puedas comunicarte cómodamente.',
-        'why.3.title': 'Propiedad femenina',
-        'why.3.desc': 'Un negocio pequeño e independiente — apoyas a tu vecina, no a una cadena.',
-        'why.4.title': 'Toque personal',
-        'why.4.desc': 'Tomamos el tiempo de conocer tu casa. Los pequeños detalles importan — y los notamos.',
-        'area.eyebrow': '<span class="eyebrow-dot"></span>Zona de servicio',
-        'area.h2': 'Limpiando con orgullo en todo el Condado de San Luis Obispo.',
-        'area.note': '¿No ves tu ciudad? Solo pregunta — con gusto viajo si encajamos bien.',
-        'contact.eyebrow': '<span class="eyebrow-dot"></span>Ponte en contacto',
-        'contact.h2': 'Pide tu cotización gratis.',
-        'contact.lede': 'Cuéntanos un poco sobre tu hogar y lo que buscas. Te respondemos dentro de un día hábil.',
-        'form.success': '¡Gracias por escribir! Te contactamos dentro de un día hábil.',
-        'form.name': 'Nombre',
-        'form.phone': 'Teléfono',
-        'form.email': 'Correo electrónico',
-        'form.city': 'Ciudad',
-        'form.city.placeholder': 'p. ej. San Luis Obispo',
-        'form.frequency': 'Frecuencia de limpieza',
-        'form.freq.notsure': 'Aún no estoy seguro',
-        'form.freq.weekly': 'Semanal',
-        'form.freq.biweekly': 'Quincenal',
-        'form.freq.monthly': 'Mensual',
-        'form.freq.onetime': 'Una sola vez',
-        'form.message': 'Cuéntanos sobre tu hogar',
-        'form.message.placeholder': 'Habitaciones, baños, metros cuadrados si los conoces, y cualquier cosa especial que debamos saber.',
-        'form.note': 'Te respondemos dentro de un día hábil.',
-        'form.send': 'Enviar solicitud <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>',
-        'footer.tagline': 'Limpieza del hogar amable y confiable en todo el Condado de San Luis Obispo. De Yesenia G.',
-        'footer.explore': 'Explorar',
-        'footer.contact': 'Contacto',
-        'footer.quote': 'Pedir cotización',
-        'footer.copyright.prefix': '©',
-        'footer.copyright': 'California Refresh Cleaning Service. Todos los derechos reservados.',
-        'footer.made': 'Hecho con cariño en el Condado de San Luis Obispo.',
-        'form.error.fail': 'Algo salió mal al enviar tu mensaje. Por favor intenta de nuevo o escribe a ca.refreshcleaning1@gmail.com.',
-        'form.error.network': 'Error de red. Por favor intenta de nuevo o escribe a ca.refreshcleaning1@gmail.com.'
-      }
-    };
-
-    const STORAGE_KEY = 'cr_lang';
-
-    function getInitialLang() {
-      const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored === 'en' || stored === 'es') return stored;
-      const browser = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-      return browser.startsWith('es') ? 'es' : 'en';
-    }
-
-    function applyLang(lang) {
-      const dict = translations[lang] || translations.en;
-      // Update <html lang>
-      document.documentElement.lang = lang;
-      // Update <title>
-      if (dict['meta.title']) document.title = dict['meta.title'];
-      // Update meta description
-      const desc = document.querySelector('meta[name="description"]');
-      if (desc && dict['meta.description']) desc.setAttribute('content', dict['meta.description']);
-      // Replace text on data-i18n elements
-      document.querySelectorAll('[data-i18n]').forEach((el) => {
-        const key = el.getAttribute('data-i18n');
-        if (key in dict) el.innerHTML = dict[key];
-      });
-      // Replace placeholders
-      document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-        const key = el.getAttribute('data-i18n-placeholder');
-        if (key in dict) el.setAttribute('placeholder', dict[key]);
-      });
-      // Update toggle button states
-      document.querySelectorAll('.lang-toggle button[data-lang]').forEach((btn) => {
-        btn.classList.toggle('active', btn.dataset.lang === lang);
-      });
-      // Persist
-      localStorage.setItem(STORAGE_KEY, lang);
-    }
-
-    // Wire up toggle clicks
-    document.querySelectorAll('.lang-toggle button[data-lang]').forEach((btn) => {
-      btn.addEventListener('click', () => applyLang(btn.dataset.lang));
-    });
-
-    // Apply initial language
-    applyLang(getInitialLang());
-
     // Footer year
     document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Smooth-friendly anchor offset for sticky nav
-    // (already handled by html { scroll-behavior: smooth })
 
     // Form submission — uses Formspree-style fetch, falls back gracefully
     const form = document.getElementById('quoteForm');
     const success = document.getElementById('formSuccess');
 
     form.addEventListener('submit', async (e) => {
-      // Basic validation
       const name = form.name.value.trim();
       const email = form.email.value.trim();
       const message = form.message.value.trim();
-      if (!name || !email || !message) {
-        // Let the browser's native validation handle this
-        return;
-      }
+      if (!name || !email || !message) return;
 
       e.preventDefault();
       const data = new FormData(form);
@@ -1205,12 +1071,10 @@
           success.classList.add('show');
           success.scrollIntoView({ behavior: 'smooth', block: 'center' });
         } else {
-          const lang = localStorage.getItem(STORAGE_KEY) || 'en';
-          alert((translations[lang] || translations.en)['form.error.fail']);
+          alert('Something went wrong sending your message. Please try again or email ca.refreshcleaning1@gmail.com.');
         }
       } catch (err) {
-        const lang = localStorage.getItem(STORAGE_KEY) || 'en';
-        alert((translations[lang] || translations.en)['form.error.network']);
+        alert('Network error. Please try again or email ca.refreshcleaning1@gmail.com.');
       }
     });
   </script>
