@@ -7,7 +7,7 @@ Live at https://www.californiarefresh.com/ (English) and https://www.californiar
 - `index.html` — English page (HTML/CSS/JS inlined)
 - `es/index.html` — Spanish page. Its `<style>` block is identical to the English page's; keep the two in sync.
 - `404.html`, `es/404.html` — "page not found" pages (English, and Spanish for anything under `/es/`)
-- `assets/` — logos and favicon; `assets/photos/` holds web-sized JPEG/WebP exports of the owner, team and product photos (originals live on the NAS under `claude-work/Projects/Califonia Refresh`)
+- `assets/` — logos and favicon; `assets/photos/` holds web-sized JPEG/WebP exports of the About-section scenes, gallery, flyers and product photo (originals live on the NAS under `claude-work/Projects/Califonia Refresh`; the client asked in Nov 2026 that no photos of the owners or staff appear on the site)
 - `robots.txt`, `sitemap.xml` — search engine files
 - `wrangler.jsonc` — Cloudflare Workers config: static assets served from the repo root; unknown paths get the
   nearest `404.html` with a 404 status (`not_found_handling`)

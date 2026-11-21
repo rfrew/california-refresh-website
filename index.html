@@ -505,6 +505,80 @@
       overflow: hidden;
       box-shadow: var(--shadow-md);
     }
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .photo-gallery picture {
+      grid-column: span 2;
+      display: block;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      background: var(--teal-soft);
+    }
+    .photo-gallery picture:nth-child(-n+2) { grid-column: span 3; }
+    .photo-gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    @media (max-width: 640px) {
+      .photo-gallery { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .photo-gallery picture, .photo-gallery picture:nth-child(-n+2) { grid-column: span 1; }
+      .photo-gallery picture:first-child { grid-column: span 2; }
+    }
+    .flyer-feature {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 36px;
+      align-items: center;
+      max-width: 860px;
+      margin: 40px auto 0;
+      padding: 28px;
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+    }
+    .flyer-feature h3 { font-size: 1.35rem; margin-bottom: 8px; }
+    .flyer-feature p { margin: 0 0 18px; }
+    .flyer-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+    .flyer-actions .mini-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+    .flyer-actions .mini-cta:hover { color: var(--primary-dark); }
+    .flyer-actions .mini-cta svg { width: 14px; height: 14px; flex: none; }
+    .flyer-thumb {
+      display: block;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.15s;
+    }
+    .flyer-thumb:hover { transform: translateY(-2px); }
+    .flyer-thumb img { display: block; width: 100%; height: auto; }
+    @media (max-width: 700px) {
+      .flyer-feature { grid-template-columns: 1fr; gap: 22px; padding: 22px; }
+      .flyer-feature .flyer-thumb { max-width: 280px; width: 100%; margin: 0 auto; }
+    }
+    .flyer-figure {
+      max-width: 340px;
+      margin: 36px auto 0;
+      text-align: center;
+    }
+    .flyer-figure figcaption {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+    }
     .about h2 .accent {
       color: var(--primary);
     }
@@ -969,8 +1043,8 @@
     <div class="container about-grid">
       <div class="about-portrait">
         <picture>
-          <source type="image/webp" srcset="/assets/photos/owners-640.webp 640w, /assets/photos/owners-1100.webp 1100w" sizes="(max-width: 800px) 90vw, 40vw" />
-          <img src="/assets/photos/owners-640.jpg" srcset="/assets/photos/owners-640.jpg 640w, /assets/photos/owners-1100.jpg 1100w" sizes="(max-width: 800px) 90vw, 40vw" width="640" height="960" fetchpriority="low" alt="Yesenia and Oscar, owners of California Refresh, standing together in front of a colorful mural" />
+          <source type="image/webp" srcset="/assets/photos/about-boardroom-640.webp 640w, /assets/photos/about-boardroom-780.webp 780w" sizes="(max-width: 800px) 90vw, 40vw" />
+          <img src="/assets/photos/about-boardroom-640.jpg" srcset="/assets/photos/about-boardroom-640.jpg 640w, /assets/photos/about-boardroom-780.jpg 780w" sizes="(max-width: 800px) 90vw, 40vw" width="640" height="960" fetchpriority="low" alt="A wooden California Refresh sign on the table of a bright office conference room" />
         </picture>
       </div>
       <div>
@@ -1017,18 +1091,40 @@
     <div class="container about-photos">
       <figure>
         <picture>
-          <source type="image/webp" srcset="/assets/photos/team-900.webp 900w, /assets/photos/team-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 60vw" />
-          <img src="/assets/photos/team-900.jpg" srcset="/assets/photos/team-900.jpg 900w, /assets/photos/team-1600.jpg 1600w" sizes="(max-width: 640px) 92vw, 60vw" width="900" height="506" loading="lazy" decoding="async" alt="Four members of the California Refresh team in their logo shirts in front of a mural" />
+          <source type="image/webp" srcset="/assets/photos/kitchen-clean-900.webp 900w, /assets/photos/kitchen-clean-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 60vw" />
+          <img src="/assets/photos/kitchen-clean-900.jpg" srcset="/assets/photos/kitchen-clean-900.jpg 900w, /assets/photos/kitchen-clean-1600.jpg 1600w" sizes="(max-width: 640px) 92vw, 60vw" width="900" height="506" loading="lazy" decoding="async" alt="A cleaner in a California Refresh apron wiping down a marble kitchen island beside a bowl of lemons and a California Refresh sign" />
         </picture>
-        <figcaption>The California Refresh team.</figcaption>
+        <figcaption>Spotless kitchens, every visit.</figcaption>
       </figure>
       <figure>
         <picture>
-          <source type="image/webp" srcset="/assets/photos/at-work-600.webp 600w, /assets/photos/at-work-1000.webp 1000w" sizes="(max-width: 640px) 92vw, 34vw" />
-          <img src="/assets/photos/at-work-600.jpg" srcset="/assets/photos/at-work-600.jpg 600w, /assets/photos/at-work-1000.jpg 1000w" sizes="(max-width: 640px) 92vw, 34vw" width="600" height="600" loading="lazy" decoding="async" alt="Oscar mopping a hallway with a bucket and a wet-floor sign" />
+          <source type="image/webp" srcset="/assets/photos/window-clean-600.webp 600w, /assets/photos/window-clean-1000.webp 1000w" sizes="(max-width: 640px) 92vw, 34vw" />
+          <img src="/assets/photos/window-clean-600.jpg" srcset="/assets/photos/window-clean-600.jpg 600w, /assets/photos/window-clean-1000.jpg 1000w" sizes="(max-width: 640px) 92vw, 34vw" width="600" height="600" loading="lazy" decoding="async" alt="A cleaner in a California Refresh uniform squeegeeing a tall office window, with a California Refresh sign and a cleaning cart behind her" />
         </picture>
-        <figcaption>Oscar on the job.</figcaption>
+        <figcaption>Streak-free windows.</figcaption>
       </figure>
+    </div>
+    <div class="container photo-gallery" role="group" aria-label="California Refresh at work">
+      <picture>
+        <source type="image/webp" srcset="/assets/photos/gallery-supply-cart-600.webp 600w, /assets/photos/gallery-supply-cart-1000.webp 1000w" sizes="(max-width: 640px) 92vw, 50vw" />
+        <img src="/assets/photos/gallery-supply-cart-600.jpg" srcset="/assets/photos/gallery-supply-cart-600.jpg 600w, /assets/photos/gallery-supply-cart-1000.jpg 1000w" sizes="(max-width: 640px) 92vw, 50vw" width="600" height="450" loading="lazy" decoding="async" alt="A smiling cleaner in a California Refresh vest beside a supply cart of spray cleaners and fresh towels in a vacation-rental living room" />
+      </picture>
+      <picture>
+        <source type="image/webp" srcset="/assets/photos/gallery-bedroom-600.webp 600w, /assets/photos/gallery-bedroom-1000.webp 1000w" sizes="(max-width: 640px) 46vw, 50vw" />
+        <img src="/assets/photos/gallery-bedroom-600.jpg" srcset="/assets/photos/gallery-bedroom-600.jpg 600w, /assets/photos/gallery-bedroom-1000.jpg 1000w" sizes="(max-width: 640px) 46vw, 50vw" width="600" height="450" loading="lazy" decoding="async" alt="A cleaner in gloves smoothing a fresh white duvet on a neatly made bed" />
+      </picture>
+      <picture>
+        <source type="image/webp" srcset="/assets/photos/gallery-vacuum-600.webp 600w, /assets/photos/gallery-vacuum-1000.webp 1000w" sizes="(max-width: 640px) 46vw, 33vw" />
+        <img src="/assets/photos/gallery-vacuum-600.jpg" srcset="/assets/photos/gallery-vacuum-600.jpg 600w, /assets/photos/gallery-vacuum-1000.jpg 1000w" sizes="(max-width: 640px) 46vw, 33vw" width="600" height="450" loading="lazy" decoding="async" alt="A cleaner in a California Refresh shirt vacuuming the rug in a bright living room" />
+      </picture>
+      <picture>
+        <source type="image/webp" srcset="/assets/photos/gallery-towels-600.webp 600w, /assets/photos/gallery-towels-1000.webp 1000w" sizes="(max-width: 640px) 46vw, 33vw" />
+        <img src="/assets/photos/gallery-towels-600.jpg" srcset="/assets/photos/gallery-towels-600.jpg 600w, /assets/photos/gallery-towels-1000.jpg 1000w" sizes="(max-width: 640px) 46vw, 33vw" width="600" height="450" loading="lazy" decoding="async" alt="A cleaner in a California Refresh shirt wiping down a supply cart stocked with spray cleaners and folded towels" />
+      </picture>
+      <picture>
+        <source type="image/webp" srcset="/assets/photos/gallery-lobby-600.webp 600w, /assets/photos/gallery-lobby-1000.webp 1000w" sizes="(max-width: 640px) 46vw, 33vw" />
+        <img src="/assets/photos/gallery-lobby-600.jpg" srcset="/assets/photos/gallery-lobby-600.jpg 600w, /assets/photos/gallery-lobby-1000.jpg 1000w" sizes="(max-width: 640px) 46vw, 33vw" width="600" height="450" loading="lazy" decoding="async" alt="A California Refresh sign on the reception desk of a polished office lobby" />
+      </picture>
     </div>
   </section>
 
@@ -1133,6 +1229,23 @@
           </a>
         </div>
       </div>
+      <div class="flyer-feature">
+        <a class="flyer-thumb" href="/assets/photos/flyer-airbnb-1316.jpg" target="_blank" rel="noopener">
+          <picture>
+            <source type="image/webp" srcset="/assets/photos/flyer-airbnb-480.webp 480w, /assets/photos/flyer-airbnb-900.webp 900w" sizes="(max-width: 700px) 280px, 260px" />
+            <img src="/assets/photos/flyer-airbnb-480.jpg" srcset="/assets/photos/flyer-airbnb-480.jpg 480w, /assets/photos/flyer-airbnb-900.jpg 900w" sizes="(max-width: 700px) 280px, 260px" width="480" height="861" loading="lazy" decoding="async" alt="California Refresh Airbnb flyer: Your 5-Star Airbnb Cleaning Partner. We Make Turnovers Easy! Our Airbnb cleaning services: same-day turnovers, professional linen service, restocking and essentials, detailed sanitizing, and a photo report for each clean. Phone 805-459-4066 or 805-459-7393. License #116315." />
+          </picture>
+          <span class="visually-hidden">(opens in a new tab)</span>
+        </a>
+        <div>
+          <h3>Hosting on Airbnb?</h3>
+          <p>Our turnover flyer covers everything we handle between guests.</p>
+          <div class="flyer-actions">
+            <a href="#contact" class="btn btn-primary">Book a Turnover</a>
+            <a href="/assets/photos/flyer-airbnb-1316.jpg" class="mini-cta" target="_blank" rel="noopener">Open the full flyer <span class="visually-hidden">(opens in a new tab)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1180,6 +1293,16 @@
           <p>Amway says it's dermatologist and allergy tested, and it publishes the full ingredient list.</p>
         </div>
       </div>
+      <figure class="flyer-figure">
+        <a class="flyer-thumb" href="/assets/photos/flyer-epa-1094.jpg" target="_blank" rel="noopener">
+          <picture>
+            <source type="image/webp" srcset="/assets/photos/flyer-epa-480.webp 480w, /assets/photos/flyer-epa-900.webp 900w" sizes="(max-width: 400px) 92vw, 340px" />
+            <img src="/assets/photos/flyer-epa-480.jpg" srcset="/assets/photos/flyer-epa-480.jpg 480w, /assets/photos/flyer-epa-900.jpg 900w" sizes="(max-width: 400px) 92vw, 340px" width="480" height="720" loading="lazy" decoding="async" alt="California Refresh flyer: We use only EPA registered products. Safe for your family, pets and planet. Homes and offices, safe for pets, planet care, with the EPA Safer Choice logo. Professional cleaning service, fresh and reliable results. Contact 805-459-4066 or 805-459-7393. License #116315." />
+          </picture>
+          <span class="visually-hidden">(opens in a new tab)</span>
+        </a>
+        <figcaption>Our products flyer. Tap to open it full size.</figcaption>
+      </figure>
       <div class="products-cta">
         <p class="cta-lead">Like what we use?</p>
         <a href="https://www.amway.com/myshop/marcosgasparcalixto" class="btn btn-primary" target="_blank" rel="sponsored noopener" aria-describedby="products-disclosure">
