@@ -327,17 +327,19 @@
       filter: blur(20px);
       z-index: 0;
     }
-    .hero-logo {
+    .hero-flyer {
       position: relative;
       z-index: 1;
-      max-width: 360px;
+      display: block;
+      max-width: 460px;
+      margin: 0 auto 28px;
+    }
+    .hero-flyer img {
       width: 100%;
       height: auto;
       display: block;
-      margin: 0 auto 16px;
-    }
-    @media (max-width: 600px) {
-      .hero-logo { max-width: 260px; }
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
     }
     .hero-inner {
       position: relative;
@@ -1008,7 +1010,10 @@
   <!-- ========== HERO ========== -->
   <header class="hero">
     <div class="container hero-inner">
-      <img src="/assets/logo-full.png" alt="California Refresh Cleaning Service" class="hero-logo" />
+      <picture class="hero-flyer">
+        <source type="image/webp" srcset="/assets/photos/hero-flyer-552.webp" />
+        <img src="/assets/photos/hero-flyer-552.jpg" width="552" height="455" fetchpriority="high" decoding="async" alt="California Refresh Cleaning Service LLC flyer: Let us clean it for you. Commercial and residential: homes, offices, Airbnb, post construction. Eco-friendly, septic safe, San Luis Obispo, CA. Free quote: (805) 459-4066 or (805) 459-7393." />
+      </picture>
       <span class="eyebrow" data-i18n="hero.eyebrow"><span class="eyebrow-dot"></span>Serving San Luis Obispo County</span>
       <h1 data-i18n="hero.h1">A spotless home, <span class="accent">made simple.</span></h1>
       <p class="lede" data-i18n="hero.lede">
