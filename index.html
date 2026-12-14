@@ -132,7 +132,7 @@
       --card: #FFFFFF;
       --ink: #15243D;
       --ink-soft: #3F4F6B;
-      --muted: #7A8499;
+      --muted: #5B6376;
       --line: #DEE5EC;
       --primary: #1B5BAA;
       --primary-dark: #134482;
@@ -142,7 +142,7 @@
       --gold: #E89A2D;
       --green: #5FBA48;
       --accent: #1FA39A;
-      --accent-dark: #16847C;
+      --accent-dark: #147770;
       --shadow-sm: 0 1px 2px rgba(45,42,38,0.04), 0 2px 8px rgba(45,42,38,0.04);
       --shadow-md: 0 4px 12px rgba(45,42,38,0.06), 0 12px 32px rgba(45,42,38,0.06);
       --radius-sm: 10px;
@@ -656,7 +656,7 @@
     .service-tag {
       display: inline-block;
       background: var(--gold);
-      color: #FFFFFF;
+      color: var(--ink);
       padding: 4px 12px;
       border-radius: 999px;
       font-size: 0.8rem;
@@ -959,13 +959,13 @@
     @media (max-width: 700px) {
       .footer-grid { grid-template-columns: 1fr; gap: 24px; }
     }
-    footer h4 {
+    footer h3 {
       color: #FFFFFF;
       font-family: 'Inter', sans-serif;
       font-size: 0.85rem;
       font-weight: 600;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
+      line-height: 1.6;
+      letter-spacing: normal;
       margin: 0 0 12px;
     }
     footer a { color: rgba(255, 255, 255, 0.85); text-decoration: none; display: block; padding: 4px 0; }
@@ -980,6 +980,16 @@
       font-size: 0.82rem;
       color: rgba(255, 255, 255, 0.5);
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+      .btn-primary:hover, .flyer-thumb:hover, .service-mini .mini-cta:hover svg { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -988,7 +998,7 @@
   <nav class="nav">
     <div class="nav-inner">
       <a href="/" class="brand" aria-label="California Refresh Cleaning Service home">
-        <img src="/assets/favicon.png" alt="" class="brand-icon" />
+        <img src="/assets/favicon.png" alt="" class="brand-icon" width="44" height="44" />
         <span class="brand-name">
           <span class="top">California</span>
           <span class="bottom">Refresh</span>
@@ -1007,6 +1017,8 @@
     </div>
   </nav>
 
+  <main id="main">
+
   <!-- ========== HERO ========== -->
   <header class="hero">
     <div class="container hero-inner">
@@ -1022,21 +1034,21 @@
       <div class="hero-cta">
         <a href="#contact" class="btn btn-primary" data-i18n="hero.cta.primary">
           Get a Free Quote
-          <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <a href="#services" class="btn btn-ghost" data-i18n="hero.cta.secondary">See Services</a>
       </div>
       <div class="hero-meta">
         <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
           <span data-i18n="hero.meta.female">Female-owned</span>
         </span>
         <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
           <span data-i18n="hero.meta.spanish">Se habla español</span>
         </span>
         <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
           <span data-i18n="hero.meta.free">Free quotes</span>
         </span>
       </div>
@@ -1075,19 +1087,19 @@
         <div class="signature-company">California Refresh Cleaning Services LLC</div>
         <div class="badge-row">
           <span class="badge">
-            <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <svg aria-hidden="true" focusable="false" class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
             <span data-i18n="badge.female">Female-owned</span>
           </span>
           <span class="badge">
-            <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <svg aria-hidden="true" focusable="false" class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             <span data-i18n="badge.bilingual">Bilingual</span>
           </span>
           <span class="badge">
-            <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="3"/></svg>
+            <svg aria-hidden="true" focusable="false" class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="3"/></svg>
             <span data-i18n="badge.local">Local to SLO County</span>
           </span>
           <span class="badge">
-            <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg aria-hidden="true" focusable="false" class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             <span data-i18n="badge.customer">Customer-first</span>
           </span>
         </div>
@@ -1144,7 +1156,7 @@
 
       <div class="service-card">
         <div class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 21h18M5 21V8l7-5 7 5v13"/>
             <path d="M9 21v-6h6v6"/>
           </svg>
@@ -1154,12 +1166,12 @@
           <h3 data-i18n="service.title">Standard Recurring Clean</h3>
           <p data-i18n="service.desc">Weekly, bi-weekly, or monthly visits with a dedicated cleaner from our team — same trusted person each time, with everything your home needs to stay tidy and feel cared for.</p>
           <ul class="service-list">
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.kitchen">Kitchens &amp; appliances (exterior)</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.bathroom">Full bathrooms</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.dust">Dusting &amp; surfaces</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.vacuum">Vacuuming &amp; mopping</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.bedroom">Bedrooms &amp; living areas</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.trash">Trash &amp; tidy-up</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.kitchen">Kitchens &amp; appliances (exterior)</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.bathroom">Full bathrooms</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.dust">Dusting &amp; surfaces</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.vacuum">Vacuuming &amp; mopping</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.bedroom">Bedrooms &amp; living areas</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service.list.trash">Trash &amp; tidy-up</span></li>
           </ul>
           <div style="margin-top: 24px;">
             <a href="#contact" class="btn btn-primary" data-i18n="service.cta">Request a Free Quote</a>
@@ -1171,7 +1183,7 @@
         <!-- Window Cleaning -->
         <div class="service-mini tone-blue">
           <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="3" width="18" height="18" rx="2"/>
               <path d="M3 12h18M12 3v18"/>
             </svg>
@@ -1179,21 +1191,21 @@
           <h3 data-i18n="service2.title">Window Cleaning</h3>
           <p data-i18n="service2.desc">Streak-free interior and exterior windows that let the California sunshine in. Add to a recurring visit or book on its own.</p>
           <ul>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.interior">Interior glass</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.exterior">Exterior glass</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.tracks">Tracks &amp; sills wiped</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.screens">Screens dusted</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.interior">Interior glass</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.exterior">Exterior glass</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.tracks">Tracks &amp; sills wiped</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service2.list.screens">Screens dusted</span></li>
           </ul>
           <a href="#contact" class="mini-cta" data-i18n="service2.cta">
             Book Window Cleaning
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
         </div>
 
         <!-- Move-In / Move-Out -->
         <div class="service-mini tone-gold">
           <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
               <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/>
             </svg>
@@ -1201,21 +1213,21 @@
           <h3 data-i18n="service3.title">Move-In / Move-Out Cleaning</h3>
           <p data-i18n="service3.desc">A deep, top-to-bottom clean for an empty home — perfect for a fresh start, or to leave the place spotless for the next family.</p>
           <ul>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.cabinets">Inside cabinets &amp; drawers</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.fridge">Inside fridge &amp; oven</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.baseboards">Baseboards &amp; doors</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.floors">Floors deep-cleaned</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.cabinets">Inside cabinets &amp; drawers</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.fridge">Inside fridge &amp; oven</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.baseboards">Baseboards &amp; doors</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service3.list.floors">Floors deep-cleaned</span></li>
           </ul>
           <a href="#contact" class="mini-cta" data-i18n="service3.cta">
             Book Move-In / Out
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
         </div>
 
         <!-- Airbnb / Short-term Rental -->
         <div class="service-mini tone-green">
           <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
               <path d="M9 22V12h6v10"/>
             </svg>
@@ -1223,14 +1235,14 @@
           <h3 data-i18n="service4.title">Airbnb &amp; Short-Term Rentals</h3>
           <p data-i18n="service4.desc">Reliable turnover cleans between guests — fresh linens, restocked basics, and a five-star ready space, every time.</p>
           <ul>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.turnover">Guest-ready turnovers</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.linens">Linens &amp; beds changed</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.restock">Restock toiletries &amp; basics</span></li>
-            <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.flexible">Flexible same-day scheduling</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.turnover">Guest-ready turnovers</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.linens">Linens &amp; beds changed</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.restock">Restock toiletries &amp; basics</span></li>
+            <li><span class="check"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span> <span data-i18n="service4.list.flexible">Flexible same-day scheduling</span></li>
           </ul>
           <a href="#contact" class="mini-cta" data-i18n="service4.cta">
             Book a Turnover
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
         </div>
       </div>
@@ -1271,28 +1283,28 @@
       <div class="products-grid">
         <div class="why-card">
           <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
           </div>
           <h3>EPA Safer Choice recognized</h3>
           <p>It's on the U.S. EPA's Safer Choice list, which requires every ingredient to meet EPA criteria for human health and the environment.</p>
         </div>
         <div class="why-card">
           <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
           </div>
           <h3>No chlorine or phosphates</h3>
           <p>Amway lists it as free of chlorine and phosphates.</p>
         </div>
         <div class="why-card">
           <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.53a2 2 0 0 1-.21.9L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.07-10.12a2 2 0 0 1-.21-.9V2"/><path d="M8.5 2h7M7 16h10"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.53a2 2 0 0 1-.21.9L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.07-10.12a2 2 0 0 1-.21-.9V2"/><path d="M8.5 2h7M7 16h10"/></svg>
           </div>
           <h3>Biodegradable formula</h3>
           <p>Amway describes its formula as biodegradable — meaning the cleaner itself, not the bottle it comes in.</p>
         </div>
         <div class="why-card">
           <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
           </div>
           <h3>Tested and transparent</h3>
           <p>Amway says it's dermatologist and allergy tested, and it publishes the full ingredient list.</p>
@@ -1330,28 +1342,28 @@
       <div class="why-grid">
         <div class="why-card">
           <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
           </div>
           <h3 data-i18n="why.1.title">Reliable &amp; on time</h3>
           <p data-i18n="why.1.desc">Your dedicated cleaner, on a schedule that suits you. No surprises.</p>
         </div>
         <div class="why-card">
           <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </div>
           <h3 data-i18n="why.2.title">Bilingual service</h3>
           <p data-i18n="why.2.desc">We serve clients in both English and Spanish, and we'll always pair you with someone you can communicate with comfortably.</p>
         </div>
         <div class="why-card">
           <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           </div>
           <h3 data-i18n="why.3.title">Female-owned</h3>
           <p data-i18n="why.3.desc">A small, independent business — you're supporting your neighbor, not a chain.</p>
         </div>
         <div class="why-card">
           <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           </div>
           <h3 data-i18n="why.4.title">Personal touch</h3>
           <p data-i18n="why.4.desc">We take time to learn your home. The little things matter — and we notice them.</p>
@@ -1458,7 +1470,7 @@
             <span class="form-note" data-i18n="form.note">We'll reply within one business day.</span>
             <button type="submit" class="btn submit-btn" data-i18n="form.send">
               Send Request
-              <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </button>
           </div>
         </form>
@@ -1466,27 +1478,29 @@
     </div>
   </section>
 
+  </main>
+
   <!-- ========== FOOTER ========== -->
   <footer>
     <div class="container">
       <div class="footer-grid">
         <div>
           <div class="footer-logo">
-            <img src="/assets/logo-white.png" alt="California Refresh Cleaning Service" />
+            <img src="/assets/logo-white.png" alt="California Refresh Cleaning Service" width="170" height="154" loading="lazy" decoding="async" />
           </div>
           <p style="margin-top: 12px; max-width: 360px;" data-i18n="footer.tagline">
             Friendly, reliable home cleaning across San Luis Obispo County. Owned and run by Yesenia and Oscar.
           </p>
         </div>
         <div>
-          <h4 data-i18n="footer.explore">Explore</h4>
+          <h3 data-i18n="footer.explore">Explore</h3>
           <a href="#about" data-i18n="nav.about">About</a>
           <a href="#services" data-i18n="nav.services">Services</a>
           <a href="#area" data-i18n="nav.area">Service Area</a>
           <a href="#contact" data-i18n="footer.contact">Contact</a>
         </div>
         <div>
-          <h4 data-i18n="footer.contact">Contact</h4>
+          <h3 data-i18n="footer.contact">Contact</h3>
           <a href="mailto:ca.refreshcleaning1@gmail.com">ca.refreshcleaning1@gmail.com</a>
           <a href="#contact" data-i18n="footer.quote">Request a quote</a>
           <a href="https://g.page/r/CYpS-yoPXJ1IEBM/review" target="_blank" rel="noopener" data-i18n="footer.review">Review us on Google</a>
@@ -1525,7 +1539,7 @@
         if (res.ok) {
           form.reset();
           success.classList.add('show');
-          success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          success.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
         } else {
           alert('Something went wrong sending your message. Please try again or email ca.refreshcleaning1@gmail.com.');
         }
