@@ -2,6 +2,8 @@
 # Wrangler reads this file at deploy time and does not serve it. Rules apply in order; a header set
 # twice is joined with a comma, so a later rule detaches ("! Name") before setting a new value.
 # Docs: https://developers.cloudflare.com/workers/static-assets/headers/
+# The cloudflareinsights.com entries are for Cloudflare Web Analytics, which Cloudflare adds to pages
+# served to real browsers (a plain curl doesn't show it).
 # HSTS is a zone setting in the owner's Cloudflare dashboard, not set here.
 
 /*
@@ -9,7 +11,7 @@
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://formspree.io; form-action https://formspree.io; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self' https://formspree.io https://cloudflareinsights.com; form-action https://formspree.io; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 # Photos and logos keep their file names when replaced, so browsers may keep them a day, then
 # revalidate (ETag). A replaced photo shows within a day.
