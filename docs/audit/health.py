@@ -80,10 +80,10 @@ parsed = {}
 for rel in ["index.html", "es/index.html", "404.html", "es/404.html"]:
     path = os.path.join(root, rel)
     src = open(path, encoding="utf-8").read()
+    before = len(problems)  # taken before parsing, so parser-raised problems get the file prefix too
     p = P()
     p.feed(src)
     p.close()
-    before = len(problems)
     for t, l in p.stack:
         problems.append(f"unclosed <{t}> from line {l}")
     for u, l in p.refs:
